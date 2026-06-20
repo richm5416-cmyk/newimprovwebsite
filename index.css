@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-artistic-bg: #F9F7F2;
+  --color-artistic-dark: #2D2926;
+  --color-artistic-accent: #D97D54;
+  --color-artistic-green: #4A5D4E;
+  --color-artistic-stone: #EDE8E0;
+  --color-artistic-muted: #5C554E;
+
+  --color-amber-50: #fefbeb;
+  --color-amber-100: #fef3c7;
+  --color-amber-200: #fde68a;
+  --color-amber-300: #fcd34d;
+  --color-amber-400: #fbbf24;
+  --color-amber-500: #f59e0b;
+  --color-amber-600: #d97706;
+  --color-amber-700: #b45309;
+  --color-amber-800: #92400e;
+  --color-amber-950: #451a03;
+}
+
+body {
+  background-color: var(--color-artistic-bg);
+  color: var(--color-artistic-dark);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Custom aesthetic scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-artistic-stone);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-artistic-muted);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-artistic-accent);
+}
+
+/* Glowing ambient backdrops for our new look */
+.glow-gold {
+  filter: drop-shadow(0 0 15px rgba(217, 125, 84, 0.15));
+}
+.glow-gold-strong {
+  filter: drop-shadow(0 0 25px rgba(217, 125, 84, 0.45));
+}
+
+/* Rich text container settings for markdown or custom blocks */
+.markdown-body {
+  font-family: var(--font-sans);
+  line-height: 1.6;
+}
+.markdown-body p {
+  margin-bottom: 0.75rem;
+}
+.markdown-body ul {
+  list-style-type: disc;
+  margin-left: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+.markdown-body li {
+  margin-bottom: 0.25rem;
+}
+

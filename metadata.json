@@ -1,0 +1,6 @@
+{
+  "name": "Artisanal Coffee Roasters",
+  "description": "An elegant, interactive coffee shop experience featuring a curated menu, customizable brews, a cart checkout simulator, and an AI Barista Matchmaker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
